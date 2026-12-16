@@ -1,6 +1,6 @@
 # PrintFarm MOM — Kullanım Kılavuzu
 
-> **Sürüm:** 1.1.0 · **Platform:** Windows 10/11 (64-bit)
+> **Sürüm:** 1.1.2 · **Platform:** Windows 10/11 (64-bit)
 
 Bu kılavuz, PrintFarm MOM'un her ekranını ve her özelliğini sırayla açıklar. Başlıklar
 uygulamadaki sol menüyle aynı sıradadır; bir özelliği ararken menüdeki adını
@@ -45,7 +45,7 @@ PrintFarm MOM yazıcıya doğrudan bağlanır; bulut hesabı veya internet bağl
 
 ### 1.2 Kurulum
 
-1. `PrintFarmMOM-Kurulum-1.1.0.exe` dosyasına çift tıklayın.
+1. `PrintFarmMOM-Kurulum-1.1.2.exe` dosyasına çift tıklayın.
 2. Windows SmartScreen uyarısı çıkarsa **Daha fazla bilgi → Yine de çalıştır** deyin.
    (Bu uyarı, henüz tanınmayan yeni programlarda görülebilir.)
 3. Kurulum sihirbazında **İleri** deyin; varsayılan klasörü değiştirmeniz gerekmez.
@@ -614,7 +614,17 @@ değerleri tutar:
 | Durum satırı | Lisanslı / deneme (kalan gün) / süre doldu |
 | Makine kodu | Bu bilgisayara özgü `XXXX-XXXX-XXXX-XXXX` kod. **Kopyala** ile alın; satıcıya gönderin |
 | Lisans Dosyası Yükle… | Satıcıdan gelen `.pfl` dosyasını seçip etkinleştirin |
-| Online aktivasyon | Lisans anahtarını girip **Etkinleştir**'e basın (satıcı bu hizmeti açtıysa) |
+| Online aktivasyon | Satın alma sonrası verilen `PF-XXXX-XXXX-XXXX` anahtarını girip **Etkinleştir**'e basın; lisans internetten alınır |
+
+**Online aktivasyon (önerilen):** Lisans anahtarınızı yazıp **Etkinleştir**'e
+bastığınızda program satıcının lisans sunucusuna bağlanır, bu bilgisayar için
+imzalı lisansı indirir ve kaydeder. İnternet bağlantısı gerekir; başarılı olunca
+durum satırı **Lisanslı** olur. Hata mesajı (anahtar bulunamadı, süre dolmuş,
+etkinleştirme sınırı…) pencerede aynen gösterilir.
+
+**Çevrimdışı (dosya):** İnterneti olmayan bilgisayarlarda makine kodunuzu
+satıcıya gönderin; size bu makine için düzenlenmiş `.pfl` dosyası iletilir.
+**Lisans Dosyası Yükle…** ile seçip etkinleştirin.
 
 Lisans bu bilgisayara bağlıdır; başka bilgisayar için düzenlenmiş dosya kabul
 edilmez. Donanım değişikliği (disk değişimi, Windows yeniden kurulumu) makine
@@ -700,4 +710,4 @@ elle silin.
 
 ---
 
-*PrintFarm MOM 1.1.0 — 3D Üretim Yönetimi*
+*PrintFarm MOM 1.1.2 — 3D Üretim Yönetimi*

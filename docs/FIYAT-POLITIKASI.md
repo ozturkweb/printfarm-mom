@@ -59,11 +59,13 @@ veya yazıcı ağ yapılandırması desteğe dahil değildir.
 1. **30 gün ücretsiz deneme** — tüm özellikler açık, ön ödeme veya kart bilgisi
    istenmez.
 2. Müşteri planı seçer ve ödemeyi yapar (havale/EFT).
-3. Müşteri uygulamadaki **Lisansı Yönet…** penceresinden **makine kodunu**
-   kopyalayıp iletir (`XXXX-XXXX-XXXX-XXXX`).
-4. Ödeme onayından sonra lisans dosyası (`.pfl`) **en geç 1 iş günü içinde**
-   e-posta veya WhatsApp ile gönderilir.
-5. Müşteri dosyayı uygulamaya yükler; lisans hemen etkinleşir.
+3. Ödeme onayından sonra lisans anahtarı (`PF-XXXX-XXXX-XXXX`) **en geç 1 iş
+   günü içinde** e-posta veya WhatsApp ile gönderilir.
+4. Müşteri anahtarı uygulamadaki **Lisans… → Online Aktivasyon** kutusuna girip
+   **Etkinleştir**'e basar; lisans internetten hemen etkinleşir.
+5. İnterneti olmayan bilgisayarlar için alternatif: müşteri **Lisansı Yönet…**
+   penceresinden **makine kodunu** (`XXXX-XXXX-XXXX-XXXX`) iletir, kendisine
+   düzenlenmiş `.pfl` dosyası gönderilir ve **Lisans Dosyası Yükle…** ile yükler.
 
 Lisans dosyası teslim edildikten sonra **iade yapılmaz**; deneme süresi
 değerlendirme için yeterlidir. Çalışmayan bir özellik varsa önce destek verilir,
@@ -101,8 +103,12 @@ koşulları geriye dönük uygulanmaz.
 
 ---
 
-## Notlar
+## 9. Müşteriye gönderilecek kısa metin
 
+> **PrintFarm MOM fiyatları**
+> - **Yıllık:** ₺3.000 / yıl — 1 bilgisayar, sınırsız yazıcı, 12 ay kullanım ve güncellemeler
+> - **Süresiz:** ₺5.000 (tek seferlik) — 1 bilgisayar, sınırsız yazıcı, süresiz kullanım ve güncellemeler
+>
 > Fiyatlar KDV dahildir. Kurulum ve eğitim hizmeti verilmez; programı kılavuzdaki
 > adımlarla kendiniz kurarsınız. Her bilgisayar için ayrı lisans gerekir.
 > Önce 30 gün ücretsiz deneyin. Lisans için makine kodunuzu gönderin.

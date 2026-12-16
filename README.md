@@ -18,7 +18,7 @@ Her sürümün **Assets** kısmında şu dosyalar bulunur:
 
 | Dosya | Açıklama |
 |---|---|
-| `PrintFarmMOM-Kurulum-1.1.1.exe` | Kurulum paketi (~258 MB) |
+| `PrintFarmMOM-Kurulum-1.1.2.exe` | Kurulum paketi (~258 MB) |
 | `SHA256SUMS.txt` | İndirilen dosyanın özeti |
 
 ![Genel Bakış](docs/kilavuz/resimler/01-genel-bakis.png)
@@ -76,7 +76,7 @@ Yazıcının kendi web arayüzü açık olmalıdır. Ayrıntılı uyumluluk notl
 
 ## Kurulum
 
-1. `PrintFarmMOM-Kurulum-1.1.1.exe` dosyasını çalıştırın.
+1. `PrintFarmMOM-Kurulum-1.1.2.exe` dosyasını çalıştırın.
 2. Windows SmartScreen uyarısı çıkarsa **Daha fazla bilgi → Yine de çalıştır** deyin.
 3. **İleri → Yükle** adımlarını izleyin.
 
@@ -114,9 +114,11 @@ programı aşağıdaki adımlarla kendiniz kurarsınız. Ayrıntılı koşullar:
 
 ## Lisanslama
 
-Program 30 gün boyunca deneme modunda çalışır. Süre sonunda **Lisansı Yönet…** penceresinden
-makine kodunuzu satıcıya iletip lisans dosyanızı alabilirsiniz. Lisans bu bilgisayara bağlıdır;
-ayrıntılar kılavuzun **9.1 Lisans** bölümündedir.
+Program 30 gün boyunca deneme modunda çalışır. Satın alma sonrası size iletilen lisans
+anahtarını (`PF-XXXX-XXXX-XXXX`) **Lisans… → Online Aktivasyon** kutusuna girip **Etkinleştir**'e
+basın; lisans internetten alınır ve bu bilgisayara bağlanır. İnternet yoksa makine kodunuzu
+satıcıya gönderip `.pfl` lisans dosyanızı isteyebilirsiniz. Ayrıntılar kılavuzun **9.1 Lisans**
+bölümündedir.
 
 > Bu depo, uygulamanın tanıtım ve kullanım belgelerini içerir. Kaynak kodun kullanımı
 > lisans sözleşmesine tabidir.
